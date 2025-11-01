@@ -1,0 +1,97 @@
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsla(0, 0%, 100%);
+    font-size: 15px;           
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 900px ;
+    
+}
+
+.box{
+    width: 250px;
+    padding: 40px;
+    gap: 20px;
+
+}
+
+#b{
+    background: hsl(31, 77%, 52%);
+    color: hsl(31, 77%, 85%);
+}
+#b button{
+    color: hsl(31, 77%, 70%);
+    background: hsl(31, 77%, 85%);
+}
+#b button:hover{
+    color: hsl(31, 77%, 70%);
+    border: 2px solid hsl(31, 77%, 70%);
+    background: transparent;
+}
+#o{
+    background: hsl(184, 100%, 22%);
+    color: hsl(184, 100%, 70%);
+}
+#o button{
+    color: hsl(184, 100%, 35%);
+    background: hsl(184, 100%, 90%);
+}
+#o button:hover{
+    color: hsl(184, 100%, 35%);
+    border: 2px solid hsl(184, 100%, 35%);
+    background: transparent;
+}
+
+#x{
+    background: hsl(179, 100%, 13%);
+    color: hsl(179, 100%, 100%);
+}
+#x button{
+    color: hsla(179, 100%, 23%);
+    background: hsl(179, 100%, 95%);
+}
+#x button:hover{
+    color: hsla(179, 100%, 23%);
+    border: 2px solid hsla(179, 100%, 23%);
+    background: transparent;
+}
+
+button{
+    background-color:hsl(0, 0%, 100%) ;
+    border-radius:15px ;
+    padding: 8px 19px;
+    border: none;
+    cursor: pointer;
+    transition:  ease;
+    margin-top: 40px;
+}
+button:hover {
+    
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+        max-width: 375px;
+    }
+    button{
+        margin-top: 5px;  
+    }
+}
+    
